@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zardariprivacy-cell.github.io/small-space-sorted/sitemap.xml
